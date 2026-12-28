@@ -3,6 +3,7 @@ import { ArrowUpRight, BookOpen, FlaskConical, Sparkles } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
+import { publications } from "@/data/portfolio";
 
 export function ResearchSection() {
   return (
@@ -27,14 +28,12 @@ export function ResearchSection() {
             className="max-w-[650px] font-serif text-5xl leading-[1.05] tracking-[-0.04em] sm:text-6xl lg:text-7xl"
             id="research-title"
           >
-            Let evidence{" "}
-            <span className="font-normal italic text-accent">move us forward.</span>
+            Research for{" "}
+            <span className="font-normal italic text-accent">better decisions.</span>
           </h2>
           <p className="mt-6 max-w-xl text-sm leading-7 text-primary-foreground/75 sm:text-base sm:leading-8">
-            Research is a way to sit with uncertainty, ask more precise
-            questions, and contribute to a wider conversation in medicine.
-            I&apos;m grateful to have contributed to three international
-            publications and always open to meaningful collaboration.
+            My research interests sit at the intersection of evidence synthesis,
+            clinical questions, and clear scientific communication.
           </p>
           <Link
             className={buttonVariants({
@@ -59,26 +58,45 @@ export function ResearchSection() {
             </div>
             <div className="mt-9 flex items-end gap-3">
               <span className="font-serif text-[6.5rem] leading-[0.8] tracking-[-0.06em] text-accent sm:text-[7.5rem]">
-                03
+                01
               </span>
               <span className="mb-1 text-[0.65rem] font-bold uppercase leading-5 tracking-[0.13em] text-primary-foreground/75">
-                International<br />publications
+                Peer-reviewed<br />publication
               </span>
             </div>
             <Separator className="my-7 bg-white/20" />
-            <div className="flex items-start gap-3">
-              <BookOpen
-                aria-hidden="true"
-                className="mt-0.5 size-4 shrink-0 text-accent"
-              />
-              <p className="text-sm leading-6 text-primary-foreground/85">
-                Curious about evidence synthesis, clinical questions, and
-                collaborative medical research.
-              </p>
-            </div>
+            {publications.map((publication) => (
+              <div className="flex items-start gap-3" key={publication.doi}>
+                <BookOpen
+                  aria-hidden="true"
+                  className="mt-0.5 size-4 shrink-0 text-accent"
+                />
+                <div>
+                  <p className="text-[0.58rem] font-bold uppercase tracking-[0.12em] text-accent">
+                    {publication.type}
+                  </p>
+                  <h3 className="mt-2 text-sm font-bold leading-6 text-primary-foreground">
+                    {publication.title}
+                  </h3>
+                  <p className="mt-2 text-xs leading-5 text-primary-foreground/65">
+                    {publication.authors}
+                    <br />
+                    {publication.journal} · {publication.detail}
+                  </p>
+                  <Link
+                    className="mt-4 inline-flex items-center gap-1.5 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-accent"
+                    href={publication.doi}
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    View DOI <ArrowUpRight aria-hidden="true" className="size-3.5" />
+                  </Link>
+                </div>
+              </div>
+            ))}
             <div className="mt-7 flex items-center justify-between border-t border-white/15 pt-4 text-[0.59rem] font-bold tracking-[0.12em] text-primary-foreground/60">
               <span>OPEN TO COLLABORATION</span>
-              <span>ISLAMABAD · PK</span>
+              <span>WAH CANTT · PK</span>
             </div>
           </CardContent>
         </Card>

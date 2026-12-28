@@ -36,8 +36,8 @@ export function AboutSection() {
             <SectionHeading
               className="[&_.section-title]:max-w-md"
               description="I'm an MBBS student at Wah Medical College, building my foundation in clinical practice while exploring medical research, student leadership, and community service."
-              eyebrow="01 / A LITTLE ABOUT ME"
-              title="Learn deeply. Care wholeheartedly."
+              eyebrow="01 / ABOUT"
+              title="Clinical curiosity, with a human touch."
               titleId="about-title"
             />
             <Link
@@ -73,9 +73,9 @@ export function AboutSection() {
         <div className="mt-16 grid gap-8 border-t border-border pt-8 md:grid-cols-[0.7fr_1.3fr] md:items-center">
           <div className="flex items-center gap-6">
             <div>
-              <p className="font-serif text-4xl leading-none text-primary">03</p>
+              <p className="font-serif text-4xl leading-none text-primary">01</p>
               <p className="mt-2 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-muted-foreground">
-                International<br />publications
+                Peer-reviewed<br />publication
               </p>
             </div>
             <div className="h-12 w-px bg-border" />

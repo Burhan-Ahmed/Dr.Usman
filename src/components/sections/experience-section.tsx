@@ -16,13 +16,13 @@ export function ExperienceSection() {
     >
       <div className="mb-12 flex flex-col gap-5 sm:mb-16 sm:flex-row sm:items-end sm:justify-between">
         <SectionHeading
-          description="Every setting brings a new perspective. Here are a few of the teams and communities I've had the privilege to learn with."
-          eyebrow="02 / LEARNING IN THE FIELD"
-          title="Experience, shaped by people."
+          description="Clinical placements, elected leadership, and community service have shaped a practical approach to learning and teamwork."
+          eyebrow="02 / EXPERIENCE"
+          title="Building experience with purpose."
           titleId="experience-title"
         />
         <p className="mb-1 shrink-0 text-xs font-semibold text-muted-foreground">
-          Islamabad <span className="mx-1 text-primary">/</span> Pakistan
+          Wah Cantt <span className="mx-1 text-primary">/</span> Pakistan
         </p>
       </div>
 
@@ -33,7 +33,7 @@ export function ExperienceSection() {
               <Activity aria-hidden="true" className="size-4" />
             </span>
             <div>
-              <h3 className="text-sm font-bold">Clinical experience</h3>
+              <h3 className="text-[0.95rem] font-bold">Clinical experience</h3>
               <p className="mt-0.5 text-[0.65rem] text-muted-foreground">
                 Supervised placements & clinical learning
               </p>
@@ -55,13 +55,13 @@ export function ExperienceSection() {
               <UsersRound aria-hidden="true" className="size-4" />
             </span>
             <div>
-              <h3 className="text-sm font-bold">Leadership & service</h3>
+              <h3 className="text-[0.95rem] font-bold">Leadership & service</h3>
               <p className="mt-0.5 text-[0.65rem] text-muted-foreground">
                 Building connections & giving back
               </p>
             </div>
             <span className="ml-auto text-[0.65rem] font-bold tracking-wider text-muted-foreground">
-              04 — 10
+              04 — 09
             </span>
           </div>
           <Card className="overflow-hidden rounded-2xl border-border/80 bg-card shadow-none">

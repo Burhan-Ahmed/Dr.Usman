@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Muhammad Usman Ahmed | Medicine, Research & Service",
     description:
-      "MBBS student, clinical learner, and medical researcher in Islamabad, Pakistan.",
+      "MBBS student, clinical learner, and medical researcher in Wah Cantt, Pakistan.",
     type: "website",
     locale: "en_PK",
   },

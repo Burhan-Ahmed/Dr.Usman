@@ -15,9 +15,10 @@ import {
 
 interface MobileNavigationProps {
   links: { label: string; href: string }[];
+  activeHref?: string;
 }
 
-export function MobileNavigation({ links }: MobileNavigationProps) {
+export function MobileNavigation({ links, activeHref }: MobileNavigationProps) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -41,7 +42,11 @@ export function MobileNavigation({ links }: MobileNavigationProps) {
         <nav aria-label="Mobile navigation" className="mt-5 flex flex-col">
           {links.map((item, index) => (
             <Link
-              className="flex items-center justify-between border-b border-border py-4 text-left text-sm font-semibold"
+              className={`flex items-center justify-between border-b border-border py-4 text-left text-[0.95rem] ${
+                activeHref === item.href
+                  ? "font-bold text-primary"
+                  : "font-semibold text-foreground"
+              }`}
               href={item.href}
               key={item.href}
               onClick={() => setOpen(false)}

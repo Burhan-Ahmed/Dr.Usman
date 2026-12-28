@@ -40,7 +40,7 @@ export function HeroSection() {
           <span className="font-normal italic text-primary/75">And care.</span>
         </h1>
 
-        <p className="mt-7 max-w-xl text-base leading-8 text-muted-foreground sm:text-lg">
+        <p className="mt-7 max-w-xl text-[1.05rem] leading-8 text-muted-foreground sm:text-lg">
           I&apos;m Muhammad Usman Ahmed—an MBBS student learning to pair
           thoughtful clinical practice with evidence, empathy, and service.
         </p>
@@ -66,7 +66,7 @@ export function HeroSection() {
         <div className="mt-12 flex flex-wrap gap-x-7 gap-y-3 border-t border-border pt-5 text-xs font-medium text-muted-foreground">
           <span className="inline-flex items-center gap-2">
             <MapPin aria-hidden="true" className="size-3.5 text-primary" />
-            Islamabad, Pakistan
+            Wah Cantt, Pakistan
           </span>
           <span className="inline-flex items-center gap-2">
             <span className="relative flex size-2">
@@ -84,11 +84,11 @@ export function HeroSection() {
         role="img"
       >
         <div className="hero-grid relative aspect-[0.97] overflow-hidden rounded-[2rem] bg-primary shadow-2xl shadow-primary/15">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_48%_45%,rgba(75,143,117,0.35),transparent_58%)]" />
-          <div className="absolute inset-0 bg-[linear-gradient(150deg,transparent_30%,rgba(9,30,26,0.42)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_48%_45%,rgba(112,149,209,0.30),transparent_58%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(150deg,transparent_30%,rgba(4,18,48,0.58)_100%)]" />
           <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[0.62rem] font-semibold tracking-[0.15em] text-primary-foreground/60 sm:left-8 sm:right-8 sm:top-8">
             <span>FIELD NOTES&nbsp; / &nbsp;2026</span>
-            <span>33°41&apos; N · 73°03&apos; E</span>
+            <span>33°46&apos; N · 72°45&apos; E</span>
           </div>
 
           <div className="hero-orbit left-1/2 top-1/2 size-[72%] -translate-x-1/2 -translate-y-1/2 rotate-[-30deg]" />
@@ -126,8 +126,8 @@ export function HeroSection() {
               RESEARCH
             </p>
             <div className="mt-1 flex items-baseline gap-1">
-              <span className="font-serif text-4xl leading-none tracking-tight">03</span>
-              <span className="text-[0.62rem] font-semibold text-primary">international publications</span>
+              <span className="font-serif text-4xl leading-none tracking-tight">01</span>
+              <span className="text-[0.62rem] font-semibold text-primary">peer-reviewed publication</span>
             </div>
             <div className="mt-3 flex items-center gap-1.5 text-[0.59rem] font-semibold text-emerald-700">
               <span className="size-1.5 rounded-full bg-emerald-600" />
@@ -148,7 +148,7 @@ export function HeroSection() {
             <p className="text-[0.6rem] font-bold tracking-[0.12em] text-muted-foreground">
               BASED IN
             </p>
-            <p className="mt-0.5 text-xs font-semibold">Islamabad, Pakistan</p>
+            <p className="mt-0.5 text-xs font-semibold">Wah Cantt, Pakistan</p>
           </div>
         </div>
       </div>

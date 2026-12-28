@@ -29,12 +29,12 @@ export function ExperienceCard({ experience, compact = false }: ExperienceCardPr
           />
         </div>
         <div className={compact ? "min-w-0" : "mt-5"}>
-          <h3 className="text-sm font-bold leading-6 tracking-tight text-foreground sm:text-base">
+          <h3 className="text-[0.95rem] font-bold leading-6 tracking-tight text-foreground sm:text-base">
             {experience.organization}
           </h3>
           <p className="mt-1 text-xs font-semibold text-primary">{experience.role}</p>
           {experience.description ? (
-            <p className="mt-3 text-xs leading-6 text-muted-foreground">
+            <p className="mt-3 text-[0.78rem] leading-6 text-muted-foreground">
               {experience.description}
             </p>
           ) : null}

@@ -14,8 +14,8 @@ export function EducationSection() {
       <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
         <SectionHeading
           description="Every chapter has helped shape the way I think about medicine and the kind of doctor I hope to become."
-          eyebrow="04 / EDUCATION"
-          title="A foundation for what comes next."
+          eyebrow="05 / EDUCATION"
+          title="The foundation of a medical career."
           titleId="education-title"
         />
         <div className="relative flex flex-col gap-3">

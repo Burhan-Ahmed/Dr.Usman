@@ -22,7 +22,7 @@ export function ContactSection() {
           <div className="max-w-2xl">
             <p className="mb-4 flex items-center gap-2 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-accent-foreground/70">
               <span className="size-1.5 rounded-full bg-primary" />
-              05 / LET&apos;S CONNECT
+              06 / CONTACT
             </p>
             <h2
               className="font-serif text-5xl leading-[1.05] tracking-[-0.045em] text-accent-foreground sm:text-6xl lg:text-7xl"
@@ -60,7 +60,7 @@ export function ContactSection() {
         <div className="relative mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-accent-foreground/15 pt-5 text-[0.65rem] font-semibold text-accent-foreground/65">
           <span className="inline-flex items-center gap-1.5">
             <MapPin aria-hidden="true" className="size-3.5" />
-            Islamabad, Pakistan
+            Wah Cantt, Pakistan
           </span>
           <span className="inline-flex items-center gap-1.5">
             Always learning, always open to connect
