@@ -2,7 +2,7 @@ import { ArrowUpRight, GraduationCap } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { education } from "@/data/portfolio";
+import { education } from "@/data/education";
 
 export function EducationSection() {
   return (

@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/section-heading";
 import {
   clinicalExperience,
   leadershipExperience,
-} from "@/data/portfolio";
+} from "@/data/experience";
 import { Card, CardContent } from "@/components/ui/card";
 
 export function ExperienceSection() {

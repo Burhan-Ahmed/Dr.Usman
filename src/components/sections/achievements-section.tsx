@@ -5,7 +5,7 @@ import {
   conferencePresentations,
   conferencesAndCourses,
   scholarshipsAndAwards,
-} from "@/data/portfolio";
+} from "@/data/achievements";
 
 export function AchievementsSection() {
   return (

@@ -3,7 +3,7 @@ import { ArrowUpRight, BookOpen, FlaskConical, Sparkles } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { publications } from "@/data/portfolio";
+import { publications } from "@/data/research";
 
 export function ResearchSection() {
   return (

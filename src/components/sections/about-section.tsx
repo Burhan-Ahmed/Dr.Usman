@@ -1,6 +1,6 @@
 import { ArrowUpRight, BookOpenCheck, HeartHandshake, Microscope } from "lucide-react";
 import Link from "next/link";
-import { clinicalSkills } from "@/data/portfolio";
+import { clinicalSkills } from "@/data/skills";
 import { SectionHeading } from "@/components/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
