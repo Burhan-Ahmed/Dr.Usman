@@ -41,7 +41,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-xl">
-      <div className="site-container flex h-[76px] items-center justify-between">
+      <div className="site-container flex h-19 items-center justify-between">
         <Link className="group flex items-center gap-3" href="#home" aria-label="Usman Ahmed, home">
           <span className="flex size-10 items-center justify-center rounded-full bg-primary font-serif text-lg text-primary-foreground transition-transform group-hover:rotate-6">
             U<span className="text-accent">.</span>
